@@ -1,6 +1,6 @@
 FROM ghcr.io/sdr-enthusiasts/docker-baseimage:base
 
-LABEL org.opencontainers.image.source="https://github.com/TheFilipcom4607/plane-alert-db-web"
+LABEL org.opencontainers.image.source="https://github.com/sdr-enthusiasts/plane-alert-db-web"
 
 # The base image already has nginx-light, curl and s6-overlay.
 RUN rm -rf /var/www/html/*
